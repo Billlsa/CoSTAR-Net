@@ -1,11 +1,11 @@
-# CoSTAR-Net
+# ReFHiS-Net
 
-CoSTAR-Net is a foreground-aware segmentation network for medical hyperspectral
-images. The architecture combines a convolutional context encoder, a structural
-Transformer encoder, sparse cross-attention integration, and an explicit
-foreground-background pathway.
+ReFHiS-Net is a reliability-aware foreground-gated segmentation network for
+medical hyperspectral images. The architecture combines a convolutional context
+encoder, a structural Transformer encoder, sparse cross-attention integration,
+and an explicit foreground-background pathway.
 
-![CoSTAR-Net architecture](assets/model_architecture.jpg)
+![ReFHiS-Net architecture](assets/model_architecture.jpg)
 
 ## Core components
 
@@ -26,9 +26,9 @@ python -m pip install -r requirements.txt
 ```python
 import torch
 
-from costar_net import build_costar_net
+from refhis_net import build_refhis_net
 
-model = build_costar_net(in_channels=16, num_classes=4)
+model = build_refhis_net(in_channels=16, num_classes=4)
 sample = torch.randn(1, 16, 128, 128)
 
 with torch.inference_mode():
@@ -50,10 +50,10 @@ python -m examples.quick_start
 ## Project structure
 
 ```text
-CoSTAR-Net/
+ReFHiS-Net/
 |-- assets/
 |   `-- model_architecture.jpg
-|-- costar_net/
+|-- refhis_net/
 |   |-- __init__.py
 |   `-- model.py
 |-- examples/
@@ -66,7 +66,7 @@ CoSTAR-Net/
 
 ## License
 
-This repository is available under the CoSTAR-Net Research Use License. See
+This repository is available under the ReFHiS-Net Research Use License. See
 [LICENSE](LICENSE) for the applicable terms.
 
 ## Contact

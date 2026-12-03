@@ -1,4 +1,4 @@
-"""Core PyTorch architecture for CoSTAR-Net."""
+"""Core PyTorch architecture for ReFHiS-Net."""
 
 from __future__ import annotations
 
@@ -331,8 +331,8 @@ def fuse_foreground_probabilities(
     return fused.clamp_min(1e-7).log()
 
 
-class CoSTARNet(nn.Module):
-    """Foreground-aware dual-encoder segmentation model."""
+class ReFHiSNet(nn.Module):
+    """Reliability-aware foreground-gated dual-encoder segmentation model."""
 
     def __init__(
         self,
@@ -397,13 +397,13 @@ class CoSTARNet(nn.Module):
         }
 
 
-def build_costar_net(
+def build_refhis_net(
     in_channels: int,
     num_classes: int,
     background_index: int | None = None,
-) -> CoSTARNet:
+) -> ReFHiSNet:
     """Build the standard repository configuration."""
-    return CoSTARNet(
+    return ReFHiSNet(
         in_channels=in_channels,
         num_classes=num_classes,
         background_index=background_index,

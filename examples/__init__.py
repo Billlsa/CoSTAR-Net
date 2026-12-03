@@ -1,2 +1,2 @@
-"""CoSTAR-Net usage examples."""
+"""ReFHiS-Net usage examples."""
 

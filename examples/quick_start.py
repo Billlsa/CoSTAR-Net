@@ -1,12 +1,12 @@
-"""Minimal shape check for CoSTAR-Net."""
+"""Minimal shape check for ReFHiS-Net."""
 
 import torch
 
-from costar_net import build_costar_net
+from refhis_net import build_refhis_net
 
 
 def main() -> None:
-    model = build_costar_net(in_channels=16, num_classes=4)
+    model = build_refhis_net(in_channels=16, num_classes=4)
     model.eval()
 
     sample = torch.randn(1, 16, 128, 128)
